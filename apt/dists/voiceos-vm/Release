@@ -2,11 +2,11 @@ Origin: Voice OS
 Label: Voice OS
 Suite: voiceos-vm
 Codename: voiceos-vm
-Date: Fri, 04 Dec 2026 20:41:06 GMT
-Valid-Until: Tue, 02 Feb 2027 20:41:06 GMT
+Date: Fri, 04 Dec 2026 21:14:31 GMT
+Valid-Until: Tue, 02 Feb 2027 21:14:31 GMT
 Architectures: arm64
 Components: main
 Acquire-By-Hash: yes
 SHA256:
- 9cc47d04a21150f5f769906f628cec61e02c4b6adf74ce9f3889a45ee9cdf1c6 5080 main/binary-arm64/Packages
- 1c320b52c3fb7bdfe16020886fd2a1796ff97696ac4a465c4320d467e98aa39d 1822 main/binary-arm64/Packages.gz
+ 7a54802f87700fae42e9870b578df050d6209c883ffdd61cf42af9987ac00b22 10380 main/binary-arm64/Packages
+ a351da234550cd073d9f0dc85424987d03554691daf2ce09967a390731d638c0 2362 main/binary-arm64/Packages.gz

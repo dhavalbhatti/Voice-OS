@@ -13,6 +13,21 @@ Filename: pool/main/voice-os-account/voice-os-account_0.3.0-1_all.deb
 Size: 15344
 SHA256: 48e6dc9f52f946cf757c0a786f8dbcf86e94fbcc93742d0cd323e5abc46d6119
 
+Package: voice-os-account
+Version: 0.4.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: AI Voice OS Project <maintainers@example.invalid>
+X-VoiceOS-Kind: os
+Depends: python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, ca-certificates, chromium, pulseaudio-utils, pocketsphinx, pocketsphinx-en-us
+Description: Voice OS desktop assistant and ChatGPT account client
+ Opens the external browser for OIDC authorization and supports eligible,
+ user-initiated assistant requests inside the local guest session.
+Filename: pool/main/voice-os-account/voice-os-account_0.4.0-1_all.deb
+Size: 15320
+SHA256: dba76e12d59361080fe2f1046e9e646f913733cdc9422f422b8c528fedcbdf28
+
 Package: voice-os-app-updates
 Version: 0.3.0-1
 Section: utils
@@ -29,6 +44,22 @@ Filename: pool/main/voice-os-app-updates/voice-os-app-updates_0.3.0-1_arm64.deb
 Size: 6768
 SHA256: db46b09097fbaf9bd31ab71e6bc14ea9c1261ad408345b69200faddff950b60f
 
+Package: voice-os-app-updates
+Version: 0.4.0-1
+Section: utils
+Priority: optional
+Architecture: arm64
+X-VoiceOS-Kind: app
+Maintainer: AI Voice OS Project <maintainers@example.invalid>
+Depends: voice-os-updates (>= 0.4.0-1), python3, python3-gi, gir1.2-gtk-3.0, pkexec
+Recommends: polkit-1-auth-agent
+Description: AI Voice OS update dashboard
+ Shows OS and app updates in one native GTK menu, reports critical
+ updates, and asks before requesting a guest restart.
+Filename: pool/main/voice-os-app-updates/voice-os-app-updates_0.4.0-1_arm64.deb
+Size: 6780
+SHA256: 327f7332827fa0db4a395f5f0b20b3605b411d253c2f82232baa9d4fd52999ff
+
 Package: voice-os-branding
 Version: 0.3.0-1
 Section: misc
@@ -41,6 +72,19 @@ Description: Voice OS identity, boot screen and sign-in artwork
 Filename: pool/main/voice-os-branding/voice-os-branding_0.3.0-1_all.deb
 Size: 71564
 SHA256: 01d527b0176ebbc29e9491be6837acd601736f193b1784f8d84c4a5963cb3f83
+
+Package: voice-os-branding
+Version: 0.4.0-1
+Section: misc
+Priority: optional
+Architecture: all
+X-VoiceOS-Kind: os
+Maintainer: Voice OS Project <maintainers@example.invalid>
+Depends: plymouth, plymouth-themes, lightdm-gtk-greeter, fonts-inter
+Description: Voice OS identity, boot screen and sign-in artwork
+Filename: pool/main/voice-os-branding/voice-os-branding_0.4.0-1_all.deb
+Size: 765220
+SHA256: db35667020e5bd299efb26fc95573105c7a045eb65f4a9b7087c51eb53b74c6d
 
 Package: voice-os-display
 Version: 0.3.0-1
@@ -56,6 +100,20 @@ Filename: pool/main/voice-os-display/voice-os-display_0.3.0-1_all.deb
 Size: 4924
 SHA256: b56a162a0200d726fc45f97bd42dac416df525fd8fb1296deaf18261329f5406
 
+Package: voice-os-display
+Version: 0.4.0-1
+Architecture: all
+Section: x11
+Priority: optional
+Maintainer: Voice OS Project <maintainers@voice-os.invalid>
+X-VoiceOS-Kind: os
+Depends: python3, python3-gi, gir1.2-gtk-3.0, x11-xserver-utils, mesa-utils, libgl1-mesa-dri
+Description: Voice OS display controls and safe resolution restoration
+ Display modes, refresh rate, automatic sizing and graphics information.
+Filename: pool/main/voice-os-display/voice-os-display_0.4.0-1_all.deb
+Size: 4924
+SHA256: fc10fe307071bad48eff551cae96f932727b3ff993eae4b3eed267f11fc1ff90
+
 Package: voice-os-release-channel
 Version: 0.3.0-1
 Architecture: all
@@ -68,6 +126,19 @@ Description: Voice OS release archive public verification key and source
 Filename: pool/main/voice-os-release-channel/voice-os-release-channel_0.3.0-1_all.deb
 Size: 2668
 SHA256: 8d4e23519409b7901cc41ca01fd878e90a72d854146e1ea5c6eea11ebe68efbd
+
+Package: voice-os-release-channel
+Version: 0.4.0-1
+Architecture: all
+Section: admin
+Priority: optional
+Maintainer: Voice OS Project <maintainers@voice-os.invalid>
+X-VoiceOS-Kind: os
+Description: Voice OS release archive public verification key and source
+ Public verification key and signed update channel for the Internet edition.
+Filename: pool/main/voice-os-release-channel/voice-os-release-channel_0.4.0-1_all.deb
+Size: 2668
+SHA256: d6d1e774f3208265c1ed1db67284f2d690bed8933cccedf40dbe22510a1eb8e0
 
 Package: voice-os-shell
 Version: 0.3.0-1
@@ -82,6 +153,21 @@ Description: Voice OS desktop session, window management and voice controls
 Filename: pool/main/voice-os-shell/voice-os-shell_0.3.0-1_all.deb
 Size: 14304
 SHA256: 64019f08788152752b1be559e78b364f95400ce52ec5b73630fe4664afba56d3
+
+Package: voice-os-shell
+Version: 0.4.0-1
+Architecture: all
+Section: x11
+Priority: optional
+Maintainer: Voice OS Project <maintainers@voice-os.invalid>
+X-VoiceOS-Kind: os
+X-VoiceOS-Restart: required
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, voice-os-tools (>= 0.4.0-1), voice-os-display (>= 0.4.0-1), voice-os-account (>= 0.4.0-1), voice-os-updates (>= 0.4.0-1), voice-os-app-updates (>= 0.4.0-1), adwaita-icon-theme, librsvg2-common, lightdm, lightdm-gtk-greeter, dbus-x11, openbox, wmctrl, x11-utils, x11-xserver-utils, xdg-utils, xdg-user-dirs, chromium, thunar, mousepad, galculator, atril, vlc, file-roller, xfce4-screenshooter, xfce4-terminal, network-manager-gnome, pavucontrol, light-locker, mate-polkit, ffmpeg, pulseaudio-utils, pocketsphinx, pocketsphinx-en-us, open-vm-tools-desktop
+Description: Voice OS desktop session, window management and voice controls
+ Native X11 workspace, application dock, launcher and local speech controls.
+Filename: pool/main/voice-os-shell/voice-os-shell_0.4.0-1_all.deb
+Size: 215568
+SHA256: 29428482860c1f00801ff8ec070a24123a347de4c196b8e550983eac52031c0a
 
 Package: voice-os-tools
 Version: 0.3.0-1
@@ -98,6 +184,21 @@ Filename: pool/main/voice-os-tools/voice-os-tools_0.3.0-1_all.deb
 Size: 7008
 SHA256: b9b685f5ce798b73cd75a9c2ebb6b3a4c06509a675639ecae1623e181fe88072
 
+Package: voice-os-tools
+Version: 0.4.0-1
+Section: utils
+Priority: optional
+X-VoiceOS-Kind: os
+Architecture: all
+Maintainer: Voice OS Project <maintainers@example.invalid>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, ffmpeg, xdg-utils, network-manager, network-manager-gnome, pulseaudio-utils, pavucontrol, open-vm-tools
+Description: Voice OS screen capture, guest settings and device utilities
+ Native X11 screenshot and screen recording tools, sound, network and
+ VMware guest information for the Voice OS desktop.
+Filename: pool/main/voice-os-tools/voice-os-tools_0.4.0-1_all.deb
+Size: 7008
+SHA256: 53fd8c02598968291cd30728a2d1a78d6a0701f507d779d3f718f863cc55678f
+
 Package: voice-os-updates
 Version: 0.3.0-1
 Section: admin
@@ -112,4 +213,19 @@ Description: AI Voice OS guest updater and policy
 Filename: pool/main/voice-os-updates/voice-os-updates_0.3.0-1_arm64.deb
 Size: 10328
 SHA256: 7135f92efa4a08613954d3afbe6fd99e38c9d4ed1543fc2235c807c6b7299dcc
+
+Package: voice-os-updates
+Version: 0.4.0-1
+Section: admin
+Priority: optional
+Architecture: arm64
+X-VoiceOS-Kind: os
+Maintainer: AI Voice OS Project <maintainers@example.invalid>
+Depends: apt, ca-certificates, debian-archive-keyring, dpkg, init-system-helpers, pkexec, polkitd, python3, python3-apt, systemd, systemd-sysv
+Description: AI Voice OS guest updater and policy
+ Checks and applies system and application package updates inside a Debian
+ ARM64 virtual machine and records pending guest restarts.
+Filename: pool/main/voice-os-updates/voice-os-updates_0.4.0-1_arm64.deb
+Size: 10328
+SHA256: ec8ac6863483b6e1a7b2fa98aeabd40774b6efc3462cb1dc5a968bac4d92eefd
 
