@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Voice OS
+Label: Voice OS
+Suite: voiceos-vm
+Codename: voiceos-vm
+Date: Fri, 04 Dec 2026 20:41:06 GMT
+Valid-Until: Tue, 02 Feb 2027 20:41:06 GMT
+Architectures: arm64
+Components: main
+Acquire-By-Hash: yes
+SHA256:
+ 9cc47d04a21150f5f769906f628cec61e02c4b6adf74ce9f3889a45ee9cdf1c6 5080 main/binary-arm64/Packages
+ 1c320b52c3fb7bdfe16020886fd2a1796ff97696ac4a465c4320d467e98aa39d 1822 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+wsDzBAEBCAAGBQJrEyViACEJEOQ13L/BvDEgFiEEM0gcbJL5DH+cnD1d5DXc
+v8G8MSDdHQwAtOjWOAWEJ3hhPOKtuezunS0JFGswiNaq8pkc4ygbN2qxhMM/
+n1DQRFI+A0YlX1k1oD69sf/ZPMY7YYyb5I6x0tNdhtpu6P8dU2tddAl1lra5
+Z2K/LoLbjFFGTZS6VbgzMxIvgIuSHtzMCfjKb/jpMDI3MaSi2xdx0/1wBIUY
+bqRG5T+2EW8mtjuAdM83sHjdYfzu+35utP4XYbuA5pALGTVWoksgUM55MplU
+ubzrU/uJlYfD3NNIiftr6RmSs3wJEJZADcrVIQFfnyqUa8gvQnEA17HjL1i1
+6QlFm1bc2/7kmb85grdS2YhLWhYf7boigrWyCxEAI+34dO1Gc2norf2lP5va
+48oAO6lfeB+yw58r8g6WlT9shLzD4EBc9CxWK/+G92CjpjH0NUYcBtNA7va+
+9udFcYFI9H+h4BFzykkK59CyoOQMt3Ntrx5jZMr7iccK2Li5oMuWuT+i2DQx
+rAvzPTqfq0Ff5eJZHAVqXoguBGOWcafNnol4Ylh2Pdl1
+=Me6V
+-----END PGP SIGNATURE-----
